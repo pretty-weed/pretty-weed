@@ -1,6 +1,6 @@
 Dandelion's Field
 
-🏴🍉🇵🇸 ↙↙↙ ⛧𝟙𝟛𝟙𝟚
+🏴🍉🇵🇸 ↙↙↙ 
 
 - 😄 Pronouns: yes, please. Anything but "it", leaning away from "he/him"
 - 🌱 I’m currently learning golang here and there, but the real learning is in Seminary right now
